@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" style="margin: 0; padding: 0; overflow: hidden;">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>V-Compass • Embed</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/embed.css" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        height: 100vh !important;
+        width: 100vw !important;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="chat chat--embed">
+      <div id="messages" class="chat__messages"></div>
+      <form id="chat-form" class="chat__form">
+        <input id="question" type="text" placeholder="Ask about professors, offices, placement contacts..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+  </html>
+
+
